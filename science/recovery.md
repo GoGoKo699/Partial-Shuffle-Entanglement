@@ -24,7 +24,7 @@ Choose constants $`p_0\gt0`$ and $`F_0\gt1/2`$ strictly below every $`p(g)`$ and
 
 ## 2. Concentration without independent pairs
 
-Apply the filter separately at each nominal position and keep only successes. On each survivor independently use a bilateral twirl preserving $`\Phi`$. Shared random Pauli operations dephase in the Bell basis and correlated single-qubit Clifford operations uniformly permute the three other labels. These operations are local. A virtual measurement of the resulting Bell labels is only a description of this diagonal ensemble.
+Apply the filter separately at each nominal position and keep only successes. On each survivor independently use a bilateral twirl preserving $`\Phi`$. Alice applies a uniformly random single-qubit Clifford and Bob applies its entrywise complex conjugate in the agreed basis. The Pauli subgroup dephases in the Bell basis and the remaining Clifford action uniformly permutes the three other labels. Forget the random choices. These operations are local. A virtual measurement of the resulting Bell labels is only a description of this diagonal ensemble.
 
 Let $`S_i`$ indicate success and $`G_i`$ indicate success with target label. For a fixed permutation, outcome $`i`$ uses only original links $`i`$ and $`\pi^{-1}(i)`$ together with independent local noise and coins. A collection of sites using mutually disjoint sets of original links has a product outcome distribution. This follows by tracing out all other instruments, which are trace preserving when their outcomes are ignored.
 
