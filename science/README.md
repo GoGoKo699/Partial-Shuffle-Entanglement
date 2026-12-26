@@ -22,3 +22,7 @@ The threshold compares two effects. Weakening a pair reduces its initial coheren
 A model with fixed points is useful when a routing system guarantees a fraction of correctly assigned channels without revealing the positions. A known residual shift, a source with reusable matching, a routing distribution specified only through its mean, or labeled erasures gives the laboratories different information. None is implicit in this guarantee.
 
 [Repository overview](../README.md) · [Learning route](../learning/README.md) · [Prior work](../references/RELATED_WORK.md) · [Tests](../verification/README.md)
+
+## A bit carried by correlations
+
+[Weaker visibility under hidden routing](visibility.md) uses the same uniform pins as [the batch problem](routing.md) with a new local constraint. Trace distance controls every readout. The proof bounds the cost of shuffling with a quantum reference and then removes the exact pin count using second differences of Pauli probabilities.

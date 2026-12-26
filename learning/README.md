@@ -30,8 +30,16 @@ To check your interpretation, change the promise to a known cyclic shift. The sh
 
 ## Why counting ebits per batch takes a stronger proof
 
-In [the repeated experiment](../science/routing.md), give the sender one clean input per five slots and apply the specified phase and replacement noise. Suppose a proof only bounds the number of ebits by the logarithm of the batch size. Doubling that size could still buy another ebit. To rule this out, return to Watrous §§5.2.2–3 on quantum relative entropy, §6.2.2 on distillation and §7.1 on permutation symmetry.
+In [the repeated experiment](../science/routing.md), give the sender one clean input per five slots and apply the specified phase and replacement noise. Suppose a proof only bounds the number of ebits by the logarithm of the batch size. Doubling that size could still buy another ebit. To rule this out, return to Watrous ``5.2.2–3 on quantum relative entropy, `6.2.2 on distillation and `7.1 on permutation symmetry.
 
 1. Start with six classical bits, uniformly distributed over the twenty balanced strings. Each bit looks fair. Compare the joint distribution with six fair coins. The log ratio on its support is about 1.68 bits. The [same calculation at larger sizes](../verification/README.md#hidden-pins-and-a-clean-slot-budget) shows why a small variance alone is insufficient.
 2. In the [survivor argument](../science/routing.md#one-survivor-with-all-previous-survivors-retained), keep every earlier arrival as quantum side information. If five shuffled sites include two replacements, the three increments use denominators 5, 4 and 3. Explain why the discarded sites still help the estimate even though their identities are hidden.
 3. In the [pin-count argument](../science/routing.md#hiding-the-exact-number-of-pins), compare the chance of exactly two successes for three fair coins with that for coins of different biases. Identify where both probabilities supply the same inverse square-root scale for large batches. Finish with the binary target test. Its separable success probability decreases by a factor of two for each extra ebit requested.
+
+## Can one hide the pin count from a measurement?
+
+Revisit M09, M24 and M26 with Watrous [`7.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.7.pdf) and [`5.2.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf). Average over permutations of the unpinned systems while leaving all reference systems in place. If three travelers each have a Bell partner, one deliberate pin gives a specified traveler a return probability of 2/3. One third comes from being pinned and one third from being left alone by the two-site shuffle.
+
+Try the [entropy estimate](../science/visibility.md#replace-the-shuffled-complement) on the other two travelers. For the first output the residual mean square along X is 1/2. For the next it is one if the first survived and 1/2 otherwise. Why keep the current noisy spin hidden from the survival record? Its correlation amplitude contributes twice in the squared bound.
+
+Now use [`3.1.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) and M30. Every binary test changes by at most trace distance. Verify that the [count estimate](../science/visibility.md#hide-the-count) vanishes faster than the complement cost. A reader who knew the pin set could discard the entire complement. The hidden-count argument would no longer describe that reader.

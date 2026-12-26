@@ -66,3 +66,7 @@ On the independent isotropic comparison state for each good type, use 26 recurre
 Rounding each fidelity bound down to nine decimal places gives a final lower bound of 0.913652865. With an 11% Pauli error cutoff, the entropy bound for hashing is about 0.674262 bits per pair. A hashing yield of one quarter therefore has slack. Including every survival factor gives an asymptotic coefficient about 1.90864 × 10⁻¹⁵, sufficient for **10⁻¹⁵ ebits per transmitted qubit** with vanishing error. Integer count losses in the fixed number of rounds vanish after division by the input size.
 
 This very small rate illustrates positivity. It gives no useful finite block length or estimate of the optimum. The [scientific argument](../science/README.md) explains how the error bound for independent inputs transfers to correlated batches.
+
+## The hidden-count comparison
+
+Run `python verification/check_visibility.py`. It counts Pauli identities with rational probabilities for 2, 3, 7 and 12 sites at three visibilities. The first difference checks a single hidden replacement. The second checks the cancellation used in [the proof](../science/visibility.md#hide-the-count). Three Bell pairs give a separate density-matrix check with all references retained. At visibility 1/5 and one pin the trace distance to independent visibility 1/15 is about 0.094161. The three-spin parity test detects an erroneous exact substitution even without any reference.
