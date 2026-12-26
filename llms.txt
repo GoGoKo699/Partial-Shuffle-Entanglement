@@ -1,0 +1,12 @@
+# Partial Shuffle Entanglement
+
+Start with README.md for the 40% routing example. The authoritative route begins at science/README.md.
+
+- What is the task? science/model.md fixes a single unknown permutation, a lower bound on its fixed positions, known identical local qubit noise, and a two-way LOCC decoder. The success test is unconditional joint overlap with a fixed number of Bell pairs.
+- When is the rate positive? science/model.md gives a one-qubit entanglement-breaking test for a fixed purified source or unrestricted encoding. The effective channel describes a marginal test. It does not give a product model for the physical block.
+- Can weaker entanglement help? science/depolarization.md proves both strict conditions and evaluates the filter. Equality is on the zero-rate side. The input probabilities are squared Schmidt amplitudes.
+- How can we exploit the signal without finding the wiring? science/recovery.md proves concentration around permutation cycles, randomizes the survivors, compares fixed counts with product states and bounds the full recurrence and stabilizer error.
+- Why can no collective decoder improve the thresholds? science/converse.md separates complete positivity for arbitrary inputs from a fixed-source second moment. It derives the uniform exact-count corollary.
+- Where can I study it? learning/README.md bridges Watrous to the argument. learning/MILESTONES.md contains the 30 understanding targets.
+- How do I check it? verification/README.md describes verification/check.py and its requirements. The checks give finite evidence and a conservative positive coefficient. The optimum positive rate is open.
+- What is inherited? references/RELATED_WORK.md and references/sources.bib distinguish complete shuffling, matching advice, symmetric inputs and purification.
