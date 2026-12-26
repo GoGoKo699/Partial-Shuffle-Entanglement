@@ -41,7 +41,7 @@ With **45% pinned**, the yield stays between positive constants in ebits per sup
 
 Suppose every pair of traveling qubits is maximally mixed for each message. Hide a uniform set of pins, shuffle the rest uniformly and include accidental matches. With independent depolarization of small visibility $`r`$, the [whole output](science/visibility.md) differs by at most $`O(r)`$ in trace distance from ordinary independent depolarization at the pinned fraction times $`r`$. This includes any untouched reference.
 
-[Locally Thermal Memory](https://github.com/GoGoKo699/Locally-Thermal-Memory) turns this estimate into an optimal readout law **without** a reference. With half the slots pinned, the 75% point moves to $`r\sqrt n/2\simeq\sqrt{2\ln n}`$. This comparison concerns one bit in growing noise. The entanglement thresholds above use fixed noise.
+[Locally Thermal Memory](https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/931aeca4347a7deaa3708bf14fae429b6e6c3cd3/science/pins.md) turns this estimate into an optimal readout law **without** a reference. With half the slots pinned, the 75% point moves to $`r\sqrt n/2\simeq\sqrt{2\ln n}`$. This comparison concerns one bit in growing noise. The entanglement thresholds above use fixed noise.
 
 ## Explore and reproduce
 

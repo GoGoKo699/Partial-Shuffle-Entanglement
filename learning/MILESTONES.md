@@ -14,73 +14,73 @@ For the [single-bit comparison](README.md#can-one-hide-the-pin-count-from-a-meas
 
 Start with one pure pair. Trace out each half in turn and identify the two Schmidt probabilities in both reduced states. This gives a physical meaning to the state of a traveler that arrives at the wrong address.
 
-Watrous `6.1 · [The traveling marginal](../science/model.md#why-the-test-involves-the-input)
+Watrous §6.1 · [The traveling marginal](../science/model.md#why-the-test-involves-the-input)
 
 ### M02 · What does a Bell pair hide locally?
 
 Using M01, compare the local populations of a Bell pair with those of a pair split 95% to 5%. Both pure pairs carry entanglement, but only the second leaves a preferred direction on a single qubit. This distinction will change the background seen by a filter.
 
-Watrous `6.1 · [Two preparations](../science/depolarization.md#a-five-slot-calculation)
+Watrous §6.1 · [Two preparations](../science/depolarization.md#a-five-slot-calculation)
 
 ### M03 · How can a channel erase a correlation?
 
 Using M01, apply a trace-and-prepare channel to one half of a pair. The untouched half keeps its marginal and the two halves become independent. Explain how mixing this operation with ideal transmission describes a noisy qubit.
 
-Watrous `2.2.2 · [The replacement map](../science/model.md#the-one-qubit-test)
+Watrous §2.2.2 · [The replacement map](../science/model.md#the-one-qubit-test)
 
 ### M04 · What does a Choi matrix measure?
 
 Using M02 and M03, feed half of a Bell pair into a channel. Relate the resulting state to the Choi matrix built with an unnormalized entangled vector. Keep track of the input dimension when moving between a physical state and an operator inequality.
 
-Watrous `2.2.2 · [Choi state](../science/model.md#the-one-qubit-test) · [Unnormalized matrix](../science/converse.md#proof-of-the-comparison)
+Watrous §2.2.2 · [Choi state](../science/model.md#the-one-qubit-test) · [Unnormalized matrix](../science/converse.md#proof-of-the-comparison)
 
 ### M05 · How does a two-qubit test detect entanglement?
 
 Using M04, transpose only Bob's indices. Explain why a negative eigenvalue rules out separability and why positivity is sufficient for separability in this dimension. Connect the Choi test to whether a channel breaks entanglement with every reference.
 
-Watrous ``6.1, 6.2.3 · [Channel test](../science/model.md#the-one-qubit-test)
+Watrous §§6.1, 6.2.3 · [Channel test](../science/model.md#the-one-qubit-test)
 
 ### M06 · What can a successful local filter change?
 
 Using M02 and M05, rescale one of Alice's basis amplitudes. Compare the probability of passing with the Bell overlap conditioned on passing. An improvement on the retained pairs matters only alongside a bound on how many remain.
 
-Watrous ``6.1, 6.2.2 · [Filter example](../science/depolarization.md#a-five-slot-calculation)
+Watrous §§6.1, 6.2.2 · [Filter example](../science/depolarization.md#a-five-slot-calculation)
 
 ### M07 · How can two distant observers agree on an error description?
 
 Using M06, describe how coordinated random local gates erase coherences between Bell labels and equalize the three unwanted labels. Distinguish a label used to analyze the state from an outcome the laboratories can observe.
 
-Watrous ``6.1, 6.2.2 · [Bilateral randomization](../science/recovery.md#2-concentration-without-independent-pairs)
+Watrous §§6.1, 6.2.2 · [Bilateral randomization](../science/recovery.md#2-concentration-without-independent-pairs)
 
 ### M08 · How do noisy pairs become reliable pairs?
 
 Using M07, track the bit and phase labels through one bilateral controlled-NOT. Explain why agreement on the measured pair can improve the survivor and why a later syndrome measurement can process many survivors together.
 
-Watrous `6.2.2 · [Recurrence and syndromes](../science/recovery.md#4-one-decoder-for-all-good-counts)
+Watrous §6.2.2 · [Recurrence and syndromes](../science/recovery.md#4-one-decoder-for-all-good-counts)
 
 ### M09 · What survives a complete shuffle?
 
 Using M03 and M04, split the qubit register into spin sectors. Identify the spin factor left intact and the multiplicity factor randomized by permutation averaging. This tells us where correlations with Alice might persist.
 
-Watrous `7.1 · [The permutation twirl](../science/converse.md#proof-of-the-comparison)
+Watrous §7.1 · [The permutation twirl](../science/converse.md#proof-of-the-comparison)
 
 ### M10 · Why introduce a second register?
 
 Using M09, group a traveler and its auxiliary qubit into one four-level site. Permuting these sites together defines a symmetric subspace. Count its basis states by the occupations of the four levels and explain why the count grows only cubically.
 
-Watrous `7.1 · [Simultaneous permutation invariants](../science/converse.md#proof-of-the-comparison)
+Watrous §7.1 · [Simultaneous permutation invariants](../science/converse.md#proof-of-the-comparison)
 
 ### M11 · How can one random state describe a whole register?
 
 Using M10, draw one random pure state on two qubits and repeat it across sites. Relate its average projector to the symmetric projector, then trace out the auxiliary qubits. Reusing the same draw leaves correlations that independent draws would erase.
 
-Watrous `7.2 · [Mixture of tensor powers](../science/converse.md#an-arbitrary-input)
+Watrous §7.2 · [Mixture of tensor powers](../science/converse.md#an-arbitrary-input)
 
 ### M12 · What would count as recovery?
 
 Combine M05, M08 and M11. Describe the allowed local operations and classical communication, the prescribed number of Bell outputs and the joint overlap including failures. Explain why a good average pair and a bound on the entire output answer different questions.
 
-Watrous ``6.1, 6.2.2 · [Operational score](../science/model.md#what-the-laboratories-know)
+Watrous §§6.1, 6.2.2 · [Operational score](../science/model.md#what-the-laboratories-know)
 
 ## Narrative and innovation
 
@@ -196,4 +196,4 @@ Now use the same hidden distribution with a 20% clean budget and fresh batches. 
 
 Under [pair uniformity](../science/visibility.md), replace the entropy radius by the exact second moment of a Pauli mean. Use M26 to decide why the uniform trace bound now vanishes with the visibility. Identify where the assumption of a reader without a reference enters the memory application.
 
-[Repeated experiment](../science/routing.md) · [Watrous ``5.2.3, 6.2.2](README.md#why-counting-ebits-per-batch-takes-a-stronger-proof) · [The theorem](../science/model.md#the-one-qubit-test) · [Scope and limits](../science/model.md#from-the-test-to-the-theorem)
+[Repeated experiment](../science/routing.md) · [Watrous §§5.2.3, 6.2.2](README.md#why-counting-ebits-per-batch-takes-a-stronger-proof) · [The theorem](../science/model.md#the-one-qubit-test) · [Scope and limits](../science/model.md#from-the-test-to-the-theorem)
