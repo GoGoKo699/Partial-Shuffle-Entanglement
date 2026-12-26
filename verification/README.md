@@ -7,13 +7,29 @@ From the repository root, use Python 3.10 or newer and NumPy.
 ```sh
 python -m pip install -r verification/requirements.txt
 python verification/check.py
+python verification/check_routing.py
 ```
 
-[The script](check.py) uses deterministic matrices and rational arithmetic. The matrix comparisons allow an absolute error of 10⁻⁹ and no relative error. A failed check raises an exception.
+Both scripts use deterministic inputs. Matrix comparisons allow an absolute error of 10⁻⁹ and no relative error. A failed check raises an exception.
+
+## Hidden pins and a clean-slot budget
+
+[The routing checks](check_routing.py) apply the phase flip and replacement directly to a Bell half. At 45% pinning they compare the partial-transpose determinant with the directional formula on a grid of vectors rescaled to radius ¾, plus the origin. The least eigenvalue of the normalized partially transposed Choi matrix is **0.001787327**. Moving the radius constraint to the output side gives a negative eigenvalue along the phase axis. Bisection using the entropy and the axial matrix gives a radius of 0.5139922924 at a 20% clean budget and a routing boundary of 0.4808940482.
+
+To test conditioning, the script averages the normalized Choi matrices over all choices of two pins. It computes the full generalized spectrum against independent pinning and compares each eigenvalue with the probability of two successes from independent coins with different biases, divided by the binomial probability of two pins. The replacement enters the physical noise with Bloch vector (¼, −¼, ½).
+
+| Slots | Largest ratio | Reciprocal binomial probability |
+| ---: | ---: | ---: |
+| 3 | 1.67260867 | 2.99289188 |
+| 4 | 1.45575129 | 2.72081080 |
+
+The entropy check entangles a reference qubit with two symmetric five-qubit states of weights one and two. At each of the first three arrivals the side information includes the reference and all previous survivors. The script reconstructs the joint state from the collective Pauli operators, checks each Schur complement on support and sums the conditional costs. Even at the exact one-site mean, the three costs are **0.5858291, 0.8240285 and 0.9995173 bits**.
+
+As a control, the uniform mixture of balanced strings has total collective variance twice the reciprocal of its length. Its relative entropy to the maximally mixed product grows from 1.678072 bits at six sites to 5.309001 bits at a thousand sites. This tests why the proof must account for the portion of the shuffle hidden by replacements. The script checks the six-site matrix directly and uses the exact count for larger sizes. These finite tests do not establish a uniform asymptotic bound.
 
 ## Channel comparison
 
-For each block size from one through four, the script enumerates all permutations of the physical qubits. It constructs the unnormalized Choi matrix J by averaging outer products of vectorized permutation matrices. Separately, it traces out one register of the joint symmetrizer and normalizes the result to obtain the output state of the replacement channel.
+For each block size from one through four, [the original checks](check.py) enumerate all permutations of the physical qubits. The script constructs the unnormalized Choi matrix J by averaging outer products of vectorized permutation matrices. Separately, it traces out one register of the joint symmetrizer and normalizes the result to obtain the output state of the replacement channel.
 
 The largest generalized eigenvalue against that channel's Choi matrix gives the smallest factor in the completely positive comparison. The trace of J squared checks the distinct second-moment argument for a fixed input.
 
