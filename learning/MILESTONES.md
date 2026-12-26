@@ -6,6 +6,8 @@ The first 12 milestones build the tools for asking what two laboratories can rec
 
 Section numbers refer to John Watrous, *The Theory of Quantum Information*, 2018 prepublication manuscript. The [tutorial](README.md) connects the book's notation to the proofs here.
 
+For the [single-bit comparison](README.md#can-one-hide-the-pin-count-from-a-measurement), revisit M09, M24, M26 and M30 in that order.
+
 ## Background and preliminaries
 
 ### M01 · What does each lab hold?
@@ -166,6 +168,8 @@ Using M14, M24 and M25, expand independent pinning and isolate the term with the
 
 [Average over subsets](../science/converse.md#hiding-the-pinned-subset)
 
+For a [fixed number of noisy positions](../science/visibility.md#hide-the-count), expand a second difference with two signed Pauli factors. Explain why matching the mean count cancels the linear term.
+
 ### M27 · Why does a fixed source need another proof?
 
 Using M02, M16 and M26, explain why a mixture ranging over every replacement state is inconclusive when only the Bell source fails. Build a comparison state with the actual traveling marginal and track how inverse fourth roots cancel the Schmidt amplitudes.
@@ -189,5 +193,7 @@ Using M15, M23, M26 and M28, solve the depolarizing inequality for an unpolarize
 Combine M23, M24 and M29. Explain how source polarization, uniform recovery and two separate upper bounds establish a positive-rate criterion for one batch. Distinguish a guaranteed fraction from a promise only in expectation. State what remains unknown about the best yield above the transition.
 
 Now use the same hidden distribution with a 20% clean budget and fresh batches. Explain why M26 could allow logarithmic growth. Keep the reference in the entropy chain, bound the expected harmonic sum after replacements and cancel the binomial cost by normalizing the Choi matrices. Compare 45% with 49% and distinguish the many-batch limit from M23.
+
+Under [pair uniformity](../science/visibility.md), replace the entropy radius by the exact second moment of a Pauli mean. Use M26 to decide why the uniform trace bound now vanishes with the visibility. Identify where the assumption of a reader without a reference enters the memory application.
 
 [Repeated experiment](../science/routing.md) · [Watrous §§5.2.3, 6.2.2](README.md#why-counting-ebits-per-batch-takes-a-stronger-proof) · [The theorem](../science/model.md#the-one-qubit-test) · [Scope and limits](../science/model.md#from-the-test-to-the-theorem)

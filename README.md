@@ -37,6 +37,12 @@ With **45% pinned**, the yield stays between positive constants in ebits per sup
 
 [Shuffled Qubit Purity Threshold](https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/d3759c2d5345c623b812692a3e9c602ce8ed8d14/science/routing.md) controls collective polarization with the reference intact. [Anonymous Bell Distillation](https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/4cfdf9ceccb75d36d590b3b96a2e0798ec80d46b/science/routing.md) gives the two protocols. Here a relative entropy bound excludes even logarithmic growth below and at the transition.
 
+## What if only one bit must survive?
+
+Suppose every pair of traveling qubits is maximally mixed for each message. Hide a uniform set of pins, shuffle the rest uniformly and include accidental matches. With independent depolarization of small visibility $`r`$, the [whole output](science/visibility.md) differs by at most $`O(r)`$ in trace distance from ordinary independent depolarization at the pinned fraction times $`r`$. This includes any untouched reference.
+
+[Locally Thermal Memory](https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/931aeca4347a7deaa3708bf14fae429b6e6c3cd3/science/pins.md) turns this estimate into an optimal readout law **without** a reference. With half the slots pinned, the 75% point moves to $`r\sqrt n/2\simeq\sqrt{2\ln n}`$. This comparison concerns one bit in growing noise. The entanglement thresholds above use fixed noise.
+
 ## Explore and reproduce
 
 - [Scientific account](science/README.md) connects the model, protocol and two converse arguments.
@@ -47,6 +53,7 @@ With **45% pinned**, the yield stays between positive constants in ebits per sup
 ```sh
 python -m pip install -r verification/requirements.txt
 python verification/check.py
+python verification/check_visibility.py
 python verification/check_routing.py
 ```
 
