@@ -85,7 +85,7 @@ At $`f=9/20,s=3/4`$ the exponent is negative and linear in $`n`$. The complement
 
 We use the stronger [polarization estimate](https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/d3759c2d5345c623b812692a3e9c602ce8ed8d14/science/routing.md#a-common-estimate-before-the-pins-are-chosen) in the following form. Before choosing the pins, introduce three auxiliary Gaussian measurements of the global Pauli means, each with variance $`1/n`$. Call their outcomes $`t`$, the conditional joint input $`\eta_t`$ and the projection of $`t`$ onto the ball of radius $`s_*`$ the vector $`u(t)`$. These are proof variables. No record goes to either laboratory.
 
-* For a uniform $`L`$-subset $`T`$ of all inputs independent of the measurements, write $`S_{a,T}`$ for the mean Pauli in direction $`a`$ on that subset. With a constant independent of the encoder,
+For a uniform $`L`$-subset $`T`$ of all inputs independent of the measurements, write $`S_{a,T}`$ for the mean Pauli in direction $`a`$ on that subset. With a constant independent of the encoder,
 
 ```math
 \mathbb E_{t,T}\sum_{a=x,y,z}
@@ -93,7 +93,7 @@ We use the stronger [polarization estimate](https://github.com/GoGoKo699/Shuffle
 \le C/L.
 ```
 
-* The delivered state $`\Omega`$ averaged over these measurements satisfies $`\Omega\ge p\omega`$ for the true delivered state $`\omega`$ and a fixed $`p\gt0`$ independent of size and encoder.
+The delivered state $`\Omega`$ averaged over these measurements satisfies $`\Omega\ge p\omega`$ for the true delivered state $`\omega`$ and a fixed $`p\gt0`$ independent of size and encoder.
 
 For the first bound, later measurements average to small collective rotations, so the total squared residual of the three means is at most $`15/n`$. The full-register spin tail controls clipping at the exact entropy radius. Sampling a uniform subset adds at most $`3/L`$. The second bound uses the full rank of the local noise Choi matrix. After normalization by its inverse square root, opposite small rotations have canceling linear terms. Pairing angles of order $`1/\sqrt n`$ gives a constant lower bound even after tensoring. This [return to the physical channel](https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/d3759c2d5345c623b812692a3e9c602ce8ed8d14/science/routing.md#returning-to-the-actual-channel) is needed because a measurement can destroy entanglement.
 

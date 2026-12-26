@@ -35,7 +35,7 @@ Suppose Alice has a clean zero for at most one in five travelers, otherwise Bell
 
 With **45% pinned**, the yield stays between positive constants in ebits per supplied batch. At **49%** it grows linearly. The [whole-batch bound](science/routing.md) puts equality on the bounded side of a **48.0894%** transition (rounded). This task uses different noise and a different source constraint from the one-block example above.
 
-[Shuffled Qubit Purity Threshold](https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/main/science/routing.md) controls collective polarization with the reference intact. [Anonymous Bell Distillation](https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/main/science/routing.md) gives the two protocols. Here a relative entropy bound excludes even logarithmic growth below and at the transition.
+[Shuffled Qubit Purity Threshold](https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/d3759c2d5345c623b812692a3e9c602ce8ed8d14/science/routing.md) controls collective polarization with the reference intact. [Anonymous Bell Distillation](https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/4cfdf9ceccb75d36d590b3b96a2e0798ec80d46b/science/routing.md) gives the two protocols. Here a relative entropy bound excludes even logarithmic growth below and at the transition.
 
 ## Explore and reproduce
 
