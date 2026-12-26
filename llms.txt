@@ -7,6 +7,7 @@ Start with README.md for the 40% routing example. The authoritative route begins
 - Can weaker entanglement help? science/depolarization.md proves both strict conditions and evaluates the filter. Equality is on the zero-rate side. The input probabilities are squared Schmidt amplitudes.
 - How can we exploit the signal without finding the wiring? science/recovery.md proves concentration around permutation cycles, randomizes the survivors, compares fixed counts with product states and bounds the full recurrence and stabilizer error.
 - Why can no collective decoder improve the thresholds? science/converse.md separates complete positivity for arbitrary inputs from a fixed-source second moment. It derives the uniform exact-count corollary.
+- Does hidden routing give unbounded ebits per supplied batch? science/routing.md fixes one clean slot per five travelers, phase flips at 1/8 and replacement at 1/5. Its entropy bound includes equality at the critical fraction. verification/check_routing.py tests the matrices, survivor costs and pin count.
 - Where can I study it? learning/README.md bridges Watrous to the argument. learning/MILESTONES.md contains the 30 understanding targets.
 - How do I check it? verification/README.md describes verification/check.py and its requirements. The checks give finite evidence and a conservative positive coefficient. The optimum positive rate is open.
 - What is inherited? references/RELATED_WORK.md and references/sources.bib distinguish complete shuffling, matching advice, symmetric inputs and purification.

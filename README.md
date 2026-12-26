@@ -29,6 +29,14 @@ The [recovery proof](science/recovery.md) handles correlations around arbitrary 
 
 The exact best rate above threshold remains open. The explicit rate certificate for this example is very small. It proves positivity and gives no practical block size.
 
+## When is the yield bounded per batch?
+
+Suppose Alice has a clean zero for at most one in five travelers, otherwise Bell halves, and a unitary on the travelers alone. Each batch has fresh uniform hidden pins and a uniform shuffle elsewhere. Each wire suffers a phase flip with probability 1/8 followed by unflagged replacement with probability 1/5. Distill across many independent batches at each fixed size.
+
+With **45% pinned**, the yield stays between positive constants in ebits per supplied batch. At **49%** it grows linearly. The [whole-batch bound](science/routing.md) puts equality on the bounded side of a **48.0894%** transition (rounded). This task uses different noise and a different source constraint from the one-block example above.
+
+[Shuffled Qubit Purity Threshold](https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/d3759c2d5345c623b812692a3e9c602ce8ed8d14/science/routing.md) controls collective polarization with the reference intact. [Anonymous Bell Distillation](https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/4cfdf9ceccb75d36d590b3b96a2e0798ec80d46b/science/routing.md) gives the two protocols. Here a relative entropy bound excludes even logarithmic growth below and at the transition.
+
 ## Explore and reproduce
 
 - [Scientific account](science/README.md) connects the model, protocol and two converse arguments.
@@ -39,6 +47,7 @@ The exact best rate above threshold remains open. The explicit rate certificate 
 ```sh
 python -m pip install -r verification/requirements.txt
 python verification/check.py
+python verification/check_routing.py
 ```
 
 ## Purpose and contact

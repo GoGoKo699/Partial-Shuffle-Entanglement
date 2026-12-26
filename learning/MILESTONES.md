@@ -184,8 +184,10 @@ Using M15, M23, M26 and M28, solve the depolarizing inequality for an unpolarize
 
 [Threshold formulas](../science/depolarization.md#the-threshold)
 
-### M30 · What exactly has been decided?
+### M30 · Can a sublinear yield still grow?
 
 Combine M23, M24 and M29. Explain how source polarization, uniform recovery and two separate upper bounds establish a positive-rate criterion for one batch. Distinguish a guaranteed fraction from a promise only in expectation. State what remains unknown about the best yield above the transition.
 
-[The theorem](../science/model.md#the-one-qubit-test) · [Scope and limits](../science/model.md#from-the-test-to-the-theorem)
+Now use the same hidden distribution with a 20% clean budget and fresh batches. Explain why M26 could allow logarithmic growth. Keep the reference in the entropy chain, bound the expected harmonic sum after replacements and cancel the binomial cost by normalizing the Choi matrices. Compare 45% with 49% and distinguish the many-batch limit from M23.
+
+[Repeated experiment](../science/routing.md) · [Watrous §§5.2.3, 6.2.2](README.md#why-counting-ebits-per-batch-takes-a-stronger-proof) · [The theorem](../science/model.md#the-one-qubit-test) · [Scope and limits](../science/model.md#from-the-test-to-the-theorem)
