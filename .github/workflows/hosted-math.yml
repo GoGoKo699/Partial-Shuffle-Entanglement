@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '1e9751488df3620c8e2b8848f9c769da5fae99cb'
+      CAPTURE_REVISION: '02a7ed0c9a1a79374b0b435c61e5eb71733a413b'
       PROOF_PAGE: 'science/visibility.md'
     steps:
       - name: Check out validation helper source
